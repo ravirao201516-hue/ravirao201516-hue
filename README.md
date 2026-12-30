@@ -20,3 +20,9 @@ I build web applications with **JavaScript** and **.NET**, and I care about clea
 ---
 
 ⭐ Thanks for visiting my profile.
+
+## Featured Projects
+
+- 🚀 [ASP.NET Core + React Starter Template](https://github.com/ravirao201516-hue/aspnet-core-react-starter) — Reusable ASP.NET Core Web API (Clean Architecture, JWT auth) + React starter template, Docker-ready, one API for web and mobile.
+- 🎨 [DreamVerse Anime Illustration Skill](https://github.com/ravirao201516-hue/dreamverse-anime-illustration-skill) — Indigo sketchbook anime illustrations with Hindi shayari for Instagram reels and YouTube Shorts.
+- 🎬 [Zelva-Style Shorts Skill](https://github.com/ravirao201516-hue/zelva-style-shorts-skill) — Plan original animated story Shorts: narration, timed beat sheet, camera grammar and captions.
